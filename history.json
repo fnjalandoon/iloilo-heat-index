@@ -69,9 +69,12 @@
      "observed": 41
     },
     "2026-12-01": {
-     "forecast": 41
+     "observed": 40
     },
     "2026-12-02": {
+     "forecast": 39
+    },
+    "2026-12-03": {
      "forecast": 40
     }
    },
@@ -147,16 +150,19 @@
      "observed": 41
     },
     "2026-12-01": {
-     "forecast": 41
+     "observed": 43
     },
     "2026-12-02": {
-     "forecast": 39
+     "forecast": 41
+    },
+    "2026-12-03": {
+     "forecast": 42
     }
    },
    "name": "La Carlota City",
    "station": "La Granja, La Carlota, Negros Occidental"
   }
  },
- "as_of": "2026-11-30",
- "updated": "2026-11-30T10:51:05+00:00"
+ "as_of": "2026-12-01",
+ "updated": "2026-12-01T10:26:59+00:00"
 }
