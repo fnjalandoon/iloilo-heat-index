@@ -2,7 +2,7 @@ name: Update heat index
 
 on:
   schedule:
-    - cron: "*/20 8-15 * * *"   # every 20 min, 4:00 PM to midnight Philippine time
+    - cron: "*/10 8-15 * * *"   # every 10 min, 4:00 PM to midnight Philippine time
   workflow_dispatch:
     inputs:
       test_notification:
