@@ -96,7 +96,10 @@
      "observed": 38
     },
     "2026-12-10": {
-     "forecast": 40
+     "forecast": 38
+    },
+    "2026-12-11": {
+     "forecast": 38
     }
    },
    "name": "Iloilo City",
@@ -198,7 +201,10 @@
      "observed": 39
     },
     "2026-12-10": {
-     "forecast": 41
+     "forecast": 37
+    },
+    "2026-12-11": {
+     "forecast": 38
     }
    },
    "name": "La Carlota City",
@@ -206,5 +212,5 @@
   }
  },
  "as_of": "2026-12-09",
- "updated": "2026-12-09T09:44:14+00:00"
+ "updated": "2026-12-09T11:26:07+00:00"
 }
