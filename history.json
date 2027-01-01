@@ -162,10 +162,13 @@
      "observed": 39
     },
     "2027-01-01": {
-     "forecast": 39
+     "observed": 36
     },
     "2027-01-02": {
-     "forecast": 38
+     "forecast": 36
+    },
+    "2027-01-03": {
+     "forecast": 39
     }
    },
    "name": "Iloilo City",
@@ -333,16 +336,19 @@
      "observed": 37
     },
     "2027-01-01": {
-     "forecast": 37
+     "observed": 37
     },
     "2027-01-02": {
      "forecast": 38
+    },
+    "2027-01-03": {
+     "forecast": 41
     }
    },
    "name": "La Carlota City",
    "station": "La Granja, La Carlota, Negros Occidental"
   }
  },
- "as_of": "2026-12-31",
- "updated": "2026-12-31T15:52:27+00:00"
+ "as_of": "2027-01-01",
+ "updated": "2027-01-01T16:12:43+00:00"
 }
